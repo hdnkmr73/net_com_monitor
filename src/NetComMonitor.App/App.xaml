@@ -1,0 +1,47 @@
+<Application x:Class="NetComMonitor.App.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnExplicitShutdown">
+  <Application.Resources>
+    <SolidColorBrush x:Key="Bg" Color="#0F1724"/>
+    <SolidColorBrush x:Key="Panel" Color="#182334"/>
+    <SolidColorBrush x:Key="Line" Color="#2A3B52"/>
+    <SolidColorBrush x:Key="Text" Color="#E8EEF7"/>
+    <SolidColorBrush x:Key="Muted" Color="#93A4BB"/>
+    <SolidColorBrush x:Key="Accent" Color="#3DDC97"/>
+    <SolidColorBrush x:Key="Warn" Color="#F5B942"/>
+    <SolidColorBrush x:Key="High" Color="#FF6B6B"/>
+    <Style TargetType="Window">
+      <Setter Property="Background" Value="{StaticResource Bg}"/>
+      <Setter Property="Foreground" Value="{StaticResource Text}"/>
+      <Setter Property="FontFamily" Value="Yu Gothic UI, Meiryo UI, Segoe UI"/>
+      <Setter Property="FontSize" Value="13"/>
+    </Style>
+    <Style TargetType="Button">
+      <Setter Property="Background" Value="#24344A"/>
+      <Setter Property="Foreground" Value="{StaticResource Text}"/>
+      <Setter Property="BorderBrush" Value="{StaticResource Line}"/>
+      <Setter Property="Padding" Value="10,6"/>
+      <Setter Property="Margin" Value="0,0,8,0"/>
+      <Setter Property="Cursor" Value="Hand"/>
+    </Style>
+    <Style TargetType="TextBox">
+      <Setter Property="Background" Value="#101A28"/>
+      <Setter Property="Foreground" Value="{StaticResource Text}"/>
+      <Setter Property="BorderBrush" Value="{StaticResource Line}"/>
+      <Setter Property="Padding" Value="6,4"/>
+    </Style>
+    <Style TargetType="DataGrid">
+      <Setter Property="Background" Value="{StaticResource Panel}"/>
+      <Setter Property="Foreground" Value="{StaticResource Text}"/>
+      <Setter Property="RowBackground" Value="#182334"/>
+      <Setter Property="AlternatingRowBackground" Value="#1D2B3E"/>
+      <Setter Property="BorderBrush" Value="{StaticResource Line}"/>
+      <Setter Property="GridLinesVisibility" Value="None"/>
+      <Setter Property="HeadersVisibility" Value="Column"/>
+      <Setter Property="AutoGenerateColumns" Value="False"/>
+      <Setter Property="IsReadOnly" Value="True"/>
+      <Setter Property="CanUserAddRows" Value="False"/>
+    </Style>
+  </Application.Resources>
+</Application>

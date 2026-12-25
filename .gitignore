@@ -1,0 +1,11 @@
+bin/
+obj/
+dist/payload/
+dist/*.pdb
+dist/*.exe
+.vs/
+*.user
+TestResults/
+*.db
+*.db-shm
+*.db-wal
